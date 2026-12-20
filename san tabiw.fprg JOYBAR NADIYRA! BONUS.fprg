@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="san tabiw"/>
+        <attribute name="authors" value="8Taq"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-20 11:28:27 "/>
+        <attribute name="created" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMTY7IjAzOjEyOjExICI7MjMxMw=="/>
+        <attribute name="edited" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMjA7IjExOjI4OjI3ICI7NTsyNDMz"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="jasirin, san, urinis" type="Integer" array="False" size=""/>
+            <assign variable="urinis" expression="1"/>
+            <assign variable="jasirin" expression="90"/>
+            <output expression="&quot;Sandi tap (1-100): &quot;" newline="True"/>
+            <input variable="san"/>
+            <while expression="san != jasirin and urinis &lt;7">
+                <output expression="&quot;urinis&quot; &amp; urinis" newline="True"/>
+                <assign variable="urinis" expression="urinis+1"/>
+                <if expression="san&lt;jasirin">
+                    <then>
+                        <output expression="&quot;Ulkenirek san ayt!&quot;" newline="True"/>
+                    </then>
+                    <else>
+                        <output expression="&quot;Kishirek san ayt!&quot;" newline="True"/>
+                    </else>
+                </if>
+                <output expression="&quot;Sandi tap (1-100): &quot;" newline="True"/>
+                <input variable="san"/>
+            </while>
+            <if expression="urinis&gt;=7">
+                <then>
+                    <output expression="&quot;Utildin!&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Taptin!&quot;" newline="True"/>
+                    <output expression="&quot;Siz &quot; &amp; urinis &amp; &quot; urinista taptiniz!&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
